@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="alt-text-auditor-task.md" />
+  </Folder>
+  <Project Path="AltTextAuditor.Api\AltTextAuditor.Api.csproj" />
+  <Project Path="AltTextAuditor.Application\AltTextAuditor.Application.csproj" />
+  <Project Path="AltTextAuditor.Domain\AltTextAuditor.Domain.csproj" />
+  <Project Path="AltTextAuditor.Infrastructure/AltTextAuditor.Infrastructure.csproj" />
+  <Project Path="AltTextAuditor.IntegrationTests/AltTextAuditor.IntegrationTests.csproj" Id="3f03b632-0a13-4311-84d6-474b8d8ac8de" />
+  <Project Path="AltTextAuditor.Tests/AltTextAuditor.Tests.csproj" Id="8a9ec116-7a2f-4678-96ba-bb9e82a2ae59" />
+</Solution>

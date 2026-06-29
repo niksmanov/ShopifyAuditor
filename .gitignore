@@ -1,0 +1,22 @@
+.vs/
+bin/
+obj/
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+
+# Frontend dependencies/build output
+node_modules/
+build/
+.react-router/
+
+# Shopify local development state
+.shopify/
+.shopify.lock
+
+# OS/editor noise
+.DS_Store
+*.user

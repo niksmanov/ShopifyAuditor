@@ -1,0 +1,31 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "759607db53c815333f291f30e308ed97"
+application_url = "https://alt-text-auditor-fe-dxfnasawerazh8ag.westeurope-01.azurewebsites.net"
+embedded = true
+name = "AltTextAuditorNikola"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_products,write_products"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[webhooks]
+api_version = "2026-04"
+
+  [[webhooks.subscriptions]]
+  uri = "/webhooks/app/uninstalled"
+  topics = [ "app/uninstalled" ]
+
+  [[webhooks.subscriptions]]
+  uri = "/webhooks/app/scopes_update"
+  topics = [ "app/scopes_update" ]
+
+[auth]
+redirect_urls = [
+  "https://alt-text-auditor-fe-dxfnasawerazh8ag.westeurope-01.azurewebsites.net/auth/callback"
+]
+
+[build]
+automatically_update_urls_on_dev = true
